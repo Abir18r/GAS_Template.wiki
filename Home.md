@@ -61,7 +61,7 @@ Reusable effects for modifying attributes (e.g., sprint speed, mana cost, cooldo
    * GameplayTags
    * Enhanced Input
 
-##2. 🚨 Add 3 Necessary Changes in Projects Settings
+## 2. 🚨 Add 3 Necessary Changes in Projects Settings
 ### Game Viewport Client Class: 
 ![Game Viewport Client](https://github.com/Abir18r/GAS_Template/blob/main/GAS_Template_Documentations/GameViewPort.png)
 ### Game Instance: 
